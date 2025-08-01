@@ -3,6 +3,7 @@ _Welcome to QBA wiki!.._
 
 * **Features**
   * [**Glueing**: Prevent unwanted interactions](glueing)
+  * [**Arrow Priority**: Easier way to use different ammo](arrow-priority)
   * [**Mossy Cobblestone**: A useful rarity](mossy-cobblestone)
   * [**Fishing**: New interactions](fishing)
   * [**Wrench**: Rotate manually and automatically](wrench)
