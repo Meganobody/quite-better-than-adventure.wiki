@@ -3,7 +3,7 @@ _Welcome to QBA wiki!.._
 
 * **Features**
   * [**Glueing**: Prevent unwanted interactions](glueing)
-  * [**Mossy Cobblestone**: A useful rarity](mossycobblestone)
+  * [**Mossy Cobblestone**: A useful rarity](mossy-cobblestone)
   * [**Fishing**: New interactions](fishing)
   * [**Wrench**: Rotate manually and automatically](wrench)
   * [**Climbing Hook**: Easier vertical travelling](climbinghook)
