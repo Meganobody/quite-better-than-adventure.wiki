@@ -1,0 +1,1 @@
+Report issues in the Github or the Forum page on [the BTA Modding](https://discordapp.com/channels/1138825919088312403/1384146049526009977) or [the offical BTA server](https://discordapp.com/channels/866992171319558144/1392568669694984293)!
