@@ -1,9 +1,1 @@
-# Features
-  * [**Glueing**: Prevent unwanted interactions](glueing)
-  * [**Mossy Cobblestone**: A useful rarity](mossycobblestone)
-  * [**Fishing**: New interactions](fishing)
-  * [**Wrench**: Rotate manually and automatically](wrench)
-  * [**Climbing Hook**: Easier vertical travelling](climbinghook)
-  * [**Crates**: A storage for large quantities](crates)
-  * [**Fan**: Push everything away](fan)
-  * [**Arrow Torch**: Light up the place](arrowtorch)
+ 
