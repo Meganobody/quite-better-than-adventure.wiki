@@ -6,8 +6,8 @@ _Welcome to QBA wiki!.._
   * [**Mossy Cobblestone**: A useful rarity](mossy-cobblestone)
   * [**Fishing**: New interactions](fishing)
   * [**Wrench**: Rotate manually and automatically](wrench)
-  * [**Climbing Hook**: Easier vertical travelling](climbinghook)
+  * [**Climbing Hook**: Easier vertical travelling](climbing-hook)
   * [**Crates**: A storage for large quantities](crates)
   * [**Fan**: Push everything away](fan)
-  * [**Arrow Torch**: Light up the place](arrowtorch)
+  * [**Arrow Torch**: Light up the place](arrow-torch)
 
