@@ -2,12 +2,12 @@
 _Welcome to QBA wiki!.._
 
 * **Features**
-  * [**Glueing**: Prevent unwanted interactions](glueing)
-  * [**Mossy Cobblestone**: A useful rarity](mossycobblestone)
+  * [**Glueing**: Prevent unwanted interactions](Glueing)
+  * [**Mossy Cobblestone**: A useful rarity](Mossycobblestone)
   * [**Fishing**: New interactions](fishing)
-  * [**Wrench**: Rotate manually and automatically](wrench)
-  * [**Climbing Hook**: Easier vertical travelling](climbinghook)
-  * [**Crates**: A storage for large quantities](crates)
-  * [**Fan**: Push everything away](fan)
-  * [**Arrow Torch**: Light up the place](arrowtorch)
+  * [**Wrench**: Rotate manually and automatically](Wrench)
+  * [**Climbing Hook**: Easier vertical travelling](Climbing Hook)
+  * [**Crates**: A storage for large quantities](Crates)
+  * [**Fan**: Push everything away](Fan)
+  * [**Arrow Torch**: Light up the place](Arrow Torch)
 
