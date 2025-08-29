@@ -8,6 +8,7 @@ Right-Click on the side of the block to rotate it around.
  * Horizontally Rotatable Blocks
  * Fully Rotatable Blocks
  * Stairs
+ * Pistons
 ***
 ### Activators
 Wrench can be used by Activator Block.
