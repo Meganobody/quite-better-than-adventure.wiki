@@ -27,8 +27,8 @@ Maze can contain such loot:
 
 <img width="640" height="400" alt="Dungeon Entrance" src="https://github.com/user-attachments/assets/7678826d-8965-4db2-9d27-53decd5590fc" />
 
-*"Dungeon Entrance"*
+>*"Dungeon Entrance"*
 
 <img width="640" height="400" alt="Mazerooms" src="https://github.com/user-attachments/assets/38112872-b2f9-4511-a547-d1966b352070" />
 
-*"Mazerooms"*
+>*"Mazerooms"*
