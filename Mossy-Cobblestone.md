@@ -1,1 +1,3 @@
-Mod gives Mossy Cobblestone blocks an ability to grow mushrooms faster. More stuff is future! :')
+***
+Mod gives Mossy Cobblestone blocks an ability to grow mushrooms faster.
+***
