@@ -1,4 +1,4 @@
-## A lot of changes! _(Everything can change in the future!)_
+## A lot of changes!
 
 You can now fish out different items from the water:
  * Fish
@@ -14,4 +14,5 @@ You can now fish out different items from the lava:
  * Bone
  * OBsidian
 
-( ! ) **Stardew Farming** replaces qba's fishing system.
+> [!CAUTION]
+> **Stardew Farming** replaces qba's fishing system.
