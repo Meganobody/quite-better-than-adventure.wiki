@@ -1,5 +1,7 @@
+***
 Mod adds an interaction for a slimeball: Now you can glue specific blocks to stop them from interactions and redstone signal!
-Supported blocks:
+***
+### Supported blocks
  * Trapdoors
  * Doors
  * [Crates](Crates) (if empty)
